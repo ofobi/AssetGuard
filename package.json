@@ -1,0 +1,21 @@
+{
+  "name": "assetguard-gis",
+  "version": "1.0.0",
+  "description": "GIS infrastructure asset management web app with an automated QA suite (Playwright, API, SQL, CI)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "playwright test",
+    "test:api": "playwright test tests/api.spec.js tests/data-quality.spec.js",
+    "report": "playwright show-report"
+  },
+  "dependencies": {
+    "@mapbox/shp-write": "^0.4.3",
+    "better-sqlite3": "^12.0.0",
+    "express": "^4.19.2",
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}
